@@ -1,7 +1,8 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
-    background(255,255,255,100);
+    background(135,206,235); 
+
 }
 
 
@@ -13,12 +14,15 @@ void draw(){
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   
   // The ground
+  fill(0,128,0)
   rect(0, 300, 400, 100);  
 
   // The sun
+  fill(255,179,67)
   ellipse(80, 64, 100, 100);  
 
   // The snowman
+  fill(248,131,121)
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
